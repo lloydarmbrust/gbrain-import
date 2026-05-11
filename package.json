@@ -1,0 +1,39 @@
+{
+  "name": "gbrain-import",
+  "version": "0.1.0",
+  "description": "Import Gmail and ChatGPT archives into GBrain or Obsidian",
+  "type": "module",
+  "bin": {
+    "gbrain-import": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "cli": "bun run src/cli.ts",
+    "mcp": "bun run src/mcp.ts"
+  },
+  "dependencies": {
+    "mailparser": "^3.7.2",
+    "mbox-reader": "^1.2.0",
+    "gray-matter": "^4.0.3",
+    "@anthropic-ai/sdk": "^0.54.0"
+  },
+  "peerDependencies": {
+    "gbrain": ">=0.19.0"
+  },
+  "peerDependenciesMeta": {
+    "gbrain": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lloydarmbrust/gbrain-import.git"
+  }
+}
